@@ -12,6 +12,14 @@ Table of Contents:
     1. Global Styles
 ////////////////////////*/
 
+:root{
+    --color-peach: f9c48b;
+    --color-atomic-tangerine: f69051;
+    --color-burnt-sienna: f26d40;
+    --color-black-bean: 260803;
+    --color-seashell: fdefec;
+}
+
 body {
     font-family: 'Dosis', sans-serif;
     font-weight: 400;
@@ -20,8 +28,20 @@ body {
 /*////////////////////////
     2. Typography
 ////////////////////////*/
+p{
+    font-size: 12px;
+}
+@media screen and (min-width: 768px){
+    p{
+        font-size: 14px;
+    }
+}
 
-
+@media screen and (min-width: 1200px){
+    p{
+        font-size: 16px;
+    }
+}
 
 /*////////////////////////
     3. Areas
